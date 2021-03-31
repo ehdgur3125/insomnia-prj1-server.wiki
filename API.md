@@ -42,7 +42,7 @@
     options:[{
       optionId:2,
       name:'-a',
-      price:'3000'
+      price:3000
     }],
     img:'경로'
   }
