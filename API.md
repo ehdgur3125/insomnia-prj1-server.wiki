@@ -85,6 +85,7 @@ output={
 {
   message:'success'
 }
+```
 
 ## GET /mylikes
 * 내가 좋아요 등록한 상품들의 목록을 가져옵니다.
