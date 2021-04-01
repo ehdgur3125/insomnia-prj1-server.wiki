@@ -64,6 +64,42 @@
 }
 ```
 
+## POST /like
+* body에 상품id를 줘서 해당 상품을 좋아요로 등록합니다.
+
+### 요청 예시
+``` js
+input={
+  itemId:3
+}
+output={
+  message:'success'
+}
+```
+
+## DELETE /like
+* path에 상품id를 줘서 해당 상품의 좋아요 등록을 취소합니다.
+
+### 응답 예시
+```js
+{
+  message:'success'
+}
+
+## GET /mylikes
+* 내가 좋아요 등록한 상품들의 목록을 가져옵니다.
+### 응답 예시
+```js
+{
+  items:[{
+    itemId:3,
+    name:'aaa',
+    likes:5,
+    purchases:3
+  }]
+}
+```
+
 # Cart
 
 ## POST /cart
@@ -167,6 +203,19 @@ output={
 }
 ```
 ## PATCH /myinfo
+* body에 수정하려는 정보를 담아 보냅니다. 바뀐 정보를 받습니다.
+
+### 요청 예시
+```js
+input={
+  address:'new address'
+}
+output={
+  email:'a@b.c',
+  address:'somewhere someplace',
+  phone:'000-0000-0000'
+}
+```
 
 # Auth
 
