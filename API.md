@@ -23,7 +23,8 @@
     name:'aaa',
     likes:5,
     purchases:3,
-    price:4000
+    minPrice:4000,
+    maxPrice:6000
   }]
 }
 ```
