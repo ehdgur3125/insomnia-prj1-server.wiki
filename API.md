@@ -231,7 +231,7 @@ input = {
 }
 
 output = {
-  message:'success'
+  accessToken:'accesstokenbyjwt'
 }
 ```
 
