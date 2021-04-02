@@ -37,6 +37,7 @@
 ```javascript
 {
   item:{
+    itemId:'1',
     name:'aaa',
     text:'this is aaa',
     likes:6,
