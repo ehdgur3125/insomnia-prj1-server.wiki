@@ -146,14 +146,17 @@ output = {
 ```
 
 ## POST /purchase
-* 현재 카트에 들어있는 물품들을 구매합니다.
--요청에 자료 필요 없음. 
+* 요청의 body에 주소,전화,환불받을계좌를 입력하고 현재 카트에 들어있는 물품들을 구매합니다.
 * Authentication Header로 로그인 여부 및 사용자 확인.
 * 구매 물품들은 서버의 카트에 있음.
 
 ### 요청 예시
 ```js
-input = {}
+input = {
+  address:"somewhere",
+  phone:'000-0000-0000",
+  account:'00000000'
+}
 output={
   data:{
     total:40000,
