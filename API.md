@@ -155,7 +155,10 @@ output = {
 ```js
 input = {}
 output={
-  message:'success'
+  data:{
+    total:40000,
+    orderId:1
+  }
 }
 ```
 
