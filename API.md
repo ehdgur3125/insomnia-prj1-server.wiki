@@ -105,6 +105,19 @@ output={
 
 # Cart
 
+## GET /cart
+* 현재 카트에 담긴 목록을 가져옵니다. 없다면 빈 카트를 만듭니다.
+
+###응답 예시
+```js
+{
+  items:{
+    text:'aaa-a',
+    price:2000,
+    quantity:3
+  }
+}
+```
 ## POST /cart
 * 상품 옵션 id와 양을 request의 body에 보내 카트에 담습니다.
 
