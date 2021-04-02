@@ -40,7 +40,6 @@
     name:'aaa',
     text:'this is aaa',
     likes:6,
-    price:4000,
     purchases:4,
     options:[{
       optionId:2,
