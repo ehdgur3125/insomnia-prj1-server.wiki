@@ -6,6 +6,7 @@
 ```javascript
 {
   categories:[{
+    id:1,
     name:'a',
     quantity:3
   }]
